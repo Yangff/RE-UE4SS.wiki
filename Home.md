@@ -16,3 +16,5 @@ Also, some people use `Enabled.txt`, rename it to `enabled.txt`.
 For BP mods with `.pak`, put them in `<Game Location>/Pal/Content/Paks/LogicMods`
 
 Finally, run it with `LD_PRELOAD=/<UE4SS Location>/libUE4SS.so /<Game Location>/Pal/Binaries/Linux/PalServer-Linux-Test <Your ARGS>`
+
+Sometimes it crashes at the early load and just like UE4SS on windows that is normal because of some racing between the async load and the hooking. If it still crash when the mods start to load .. something may go wrong..
