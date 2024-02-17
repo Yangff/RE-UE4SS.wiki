@@ -18,3 +18,18 @@ For BP mods with `.pak`, put them in `<Game Location>/Pal/Content/Paks/LogicMods
 Finally, run it with `LD_PRELOAD=/<UE4SS Location>/libUE4SS.so /<Game Location>/Pal/Binaries/Linux/PalServer-Linux-Test <Your ARGS>`
 
 Sometimes it crashes at the early load and just like UE4SS on windows that is normal because of some racing between the async load and the hooking. If it still crash when the mods start to load .. something may go wrong..
+
+# Known Issues
+## BP Mod
+
+If you encounter that blueprint mods are not being loaded, but Lua scripts run normally, particularly, you observe that the RegisterInitGameStatePostHook hooking point is not being executed correctly, please check the execution time of PS Scan in your output:
+
+```
+09:32:45.604224170] [PS] Scan finished in 647.136743ms
+```
+
+If you see that the time here takes several seconds, then the possible issue is because the scan took too long, and the game has already finished loading, thus when it register the hook, the game already loaded and the function was called, you're missing the hook point.
+You can try giving the game more cores to reduce the scan time, or manually trigger this hook point.
+
+
+This address should be cached; I'm not sure why it didn't happen under Linux. This issue should improve once fixed in the future (it occurs mostly on the first load after each version update).
