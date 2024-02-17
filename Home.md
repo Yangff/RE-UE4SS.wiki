@@ -3,7 +3,7 @@ About the Linux porting.
 This Linux port is experimental and does not support many Windows features such as keyboards, GUIs, Reload mods, Dump headers etc.
 Make sure you have some Linux basics before you try it, for example you should know that Linux is case sensitive, and that on Linux you should use `/` instead of `\\` in some scripts.
 
-You can download the compiled .so file here https://github.com/Yangff/RE-UE4SS/actions 
+You can download the compiled .so file here https://github.com/Yangff/RE-UE4SS/actions . I will push new code and it will compile automatically so not every new build will work, but for exmplae, https://github.com/Yangff/RE-UE4SS/actions/runs/7940177584 should work. 
 
 The BPModLoader from the UE4SS 3.0.0 release will not work with this version, please use the older versions of the Mod Loader and BPML_GenericFunctions in the https://github.com/Yangff/RE-UE4SS/tree/main/assets/Mods directory. 
 
