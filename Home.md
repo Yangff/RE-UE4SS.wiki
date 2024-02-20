@@ -35,6 +35,15 @@ You can try giving the game more cores to reduce the scan time, or manually trig
 This address should be cached; I'm not sure why it didn't happen under Linux. This issue should improve once fixed in the future (it occurs mostly on the first load after each version update).
 
 # Builds
+
 https://github.com/Yangff/RE-UE4SS/actions/runs/7941134296/
 
 This should fix the problem that randomly crashes at exit.
+
+***
+
+https://github.com/Yangff/RE-UE4SS/actions/runs/7974108620
+
+https://github.com/Yangff/RE-UE4SS/actions/runs/7974108622
+
+This is the first version with the new string typing works for both Windows and Linux.
