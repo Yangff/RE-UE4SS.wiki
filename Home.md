@@ -50,6 +50,14 @@ Make sure your Linux has UTF-8 locals installed correctly, this should not be a 
 ## libncurses
 The default link is to libncurses**w**.so.6, which can cause problems if you're using a very old version of Linux, or if you've only installed libncurses(without w).
 
+## Icons
+If you want to see the icon in the TUI interface, you can modify the configuration file's
+``
+[TUI]
+TUINerdFont=0
+```
+to 1, provided you properly install a nerd font (preferably equal-width) https://www.nerdfonts.com/ and set it as your terminal font.
+
 # Known Issues
 ## BP Mod
 
