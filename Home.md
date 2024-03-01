@@ -29,6 +29,23 @@ Case sensitive shouldn't be a problem right now, but if it can't find your mod p
 
 We've rebased to the v3.0.1 so we should support the api required by latest bpmodloader 
 
+## TUI
+TUI requires a Terminal that supports mouse and xterm-256color, e.g. Windows Terminal https://www.microsoft.com/store/productId/9N0DX20HK701 
+If you are experiencing strange display problems, check that your TERM environment variable is correctly set to xterm-256color .
+
+It should be enabled by default, if you don't need it please disable it in the config `GuiConsoleEnabled` and `GuiConsoleVisible` .
+
+
+## Keybinding
+
+I've created a keybinding as long as you're using the tui. 
+
+Due to terminal limitations, some keys may not be mapped correctly, e.g. Ctrl+something cannot be combined with Shift, there is a limit to the number of key combinations that can be made with Alt, and pressing ESC and then pressing another key is treated as pressing alt+x. For example, shift changes upper/lower caes, so pressing a letter with a caps lock is treated as if it were a shift, except for symbols and numbers. shift, except for symbols and numbers. Duplicate keystrokes for Enter and ctrl+J...
+
+
+Translated with DeepL.com (free version)
+
+
 # Known Issues
 ## BP Mod
 
