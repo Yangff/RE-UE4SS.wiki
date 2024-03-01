@@ -7,6 +7,8 @@ You can download the compiled .so file here https://github.com/Yangff/RE-UE4SS/a
 
 <s>The BPModLoader from the UE4SS 3.0.0 release will not work with this version, please use the older versions of the Mod Loader and BPML_GenericFunctions in the https://github.com/Yangff/RE-UE4SS/tree/main/assets/Mods directory. </s>
 
+you should use the latest BPModLoader.
+
 Download and unzip it to your preferred location <UE4SS Location>, you'll get the .so and .ini files.
 
 Create a Mods directory under this location and add your favorite mods, then open them and if you see Scripts, rename it to scripts.
@@ -23,6 +25,8 @@ Sometimes it crashes at the early load and just like UE4SS on windows that is no
 # Update
 
 Case sensitive shouldn't be a problem right now, but if it can't find your mod please check that and let me know it's not working for which file (mods.txt? enabled.txt? etc)
+
+We've rebased to the v3.0.1 so we should support the api required by latest bpmodloader 
 
 # Known Issues
 ## BP Mod
