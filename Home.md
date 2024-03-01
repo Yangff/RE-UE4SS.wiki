@@ -5,7 +5,7 @@ Make sure you have some Linux basics before you try it, for example you should k
 
 You can download the compiled .so file here https://github.com/Yangff/RE-UE4SS/actions . I will push new code and it will compile automatically so not every new build will work, but for exmplae, https://github.com/Yangff/RE-UE4SS/actions/runs/7941134296/ should work. More details info on buills are on the last section of this page.
 
-~~The BPModLoader from the UE4SS 3.0.0 release will not work with this version, please use the older versions of the Mod Loader and BPML_GenericFunctions in the https://github.com/Yangff/RE-UE4SS/tree/main/assets/Mods directory. ~~
+<s>The BPModLoader from the UE4SS 3.0.0 release will not work with this version, please use the older versions of the Mod Loader and BPML_GenericFunctions in the https://github.com/Yangff/RE-UE4SS/tree/main/assets/Mods directory. </s>
 
 Download and unzip it to your preferred location <UE4SS Location>, you'll get the .so and .ini files.
 
