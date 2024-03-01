@@ -42,6 +42,13 @@ I've created a keybinding as long as you're using the tui.
 
 Due to terminal limitations, some keys may not be mapped correctly, e.g. Ctrl+something cannot be combined with Shift, there is a limit to the number of key combinations that can be made with Alt, and pressing ESC and then pressing another key is treated as pressing alt+x. For example, shift changes upper/lower caes, so pressing a letter with a caps lock is treated as if it were a shift, except for symbols and numbers. shift, except for symbols and numbers. Duplicate keystrokes for Enter and ctrl+J...
 
+This is based on EN-US keyboards, using other keyboards may give different results, I don't have a mac keyboard so I'm not sure what the keys look like on a mac.
+
+## Locales
+Make sure your Linux has UTF-8 locals installed correctly, this should not be a problem on most distributions, but a few may not have UTF-8 locals installed.
+
+## libncurses
+The default link is to libncurses**w**.so.6, which can cause problems if you're using a very old version of Linux, or if you've only installed libncurses(without w).
 
 # Known Issues
 ## BP Mod
