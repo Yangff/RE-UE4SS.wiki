@@ -36,6 +36,13 @@ This address should be cached; I'm not sure why it didn't happen under Linux. Th
 
 # Builds
 
+
+Latest build that should work for most apis including the registerkey
+
+https://github.com/Yangff/RE-UE4SS/actions/runs/8092207290
+
+***
+
 https://github.com/Yangff/RE-UE4SS/actions/runs/7941134296/
 
 This should fix the problem that randomly crashes at exit.
@@ -47,3 +54,5 @@ https://github.com/Yangff/RE-UE4SS/actions/runs/7974108620
 https://github.com/Yangff/RE-UE4SS/actions/runs/7974108622
 
 This is the first version with the new string typing works for both Windows and Linux.
+
+***
