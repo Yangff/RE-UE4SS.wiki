@@ -29,6 +29,11 @@ Case sensitive shouldn't be a problem right now, but if it can't find your mod p
 
 We've rebased to the v3.0.1 so we should support the api required by latest bpmodloader 
 
+## glibc
+You will need glibc >= 2.35 and [GLIBCXX >= 3.4.32](https://github.com/UE4SS-RE/RE-UE4SS/pull/384#issuecomment-1960433457) in order to use it. 
+On ubuntu 22.04 that means you will need to install https://ubuntu.pkgs.org/22.04/ubuntu-main-amd64/libstdc++6_12-20220319-1ubuntu1_amd64.deb.html thanks to Cellenseres. 
+
+
 ## TUI
 TUI requires a Terminal that supports mouse and xterm-256color, e.g. Windows Terminal https://www.microsoft.com/store/productId/9N0DX20HK701 
 If you are experiencing strange display problems, check that your TERM environment variable is correctly set to xterm-256color .
