@@ -11,9 +11,10 @@ you should use the latest BPModLoader.
 
 Download and unzip it to your preferred location <UE4SS Location>, you'll get the .so and .ini files.
 
-Create a Mods directory under this location and add your favorite mods, then open them and if you see Scripts, rename it to scripts.
-Open these scripts and if it has functions for registering shortcuts such as RegisterKeyBind, delete them. 
-Also, some people use `Enabled.txt`, rename it to `enabled.txt`. 
+Let's call this location `<UE4SS Location>`.
+Under `<UE4SS Location>`, create a Mods directory under this location and add your favorite mods, <s>then open them and if you see Scripts, rename it to scripts.</s>
+<s>Open these scripts and if it has functions for registering shortcuts such as RegisterKeyBind, delete them. </s>
+<s>Also, some people use `Enabled.txt`, rename it to `enabled.txt`. </s>
 
 For BP mods with `.pak`, put them in `<Game Location>/Pal/Content/Paks/LogicMods`
 
