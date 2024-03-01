@@ -31,7 +31,7 @@ We've rebased to the v3.0.1 so we should support the api required by latest bpmo
 
 ## glibc
 You will need glibc >= 2.35 and [GLIBCXX >= 3.4.32](https://github.com/UE4SS-RE/RE-UE4SS/pull/384#issuecomment-1960433457) in order to use it. 
-On ubuntu 22.04 that means you will need to install https://ubuntu.pkgs.org/22.04/ubuntu-main-amd64/libstdc++6_12-20220319-1ubuntu1_amd64.deb.html thanks to Cellenseres. 
+On ubuntu 22.04 that means you will need to install https://ubuntu.pkgs.org/22.04/ubuntu-main-amd64/libstdc++6_12-20220319-1ubuntu1_amd64.deb.html thanks to Cellenseres. I will see if I can manage to static link the glibcxx. 
 
 
 ## TUI
