@@ -60,6 +60,65 @@ TUINerdFont=0
 
 to 1, provided you properly install a nerd font (preferably equal-width) https://www.nerdfonts.com/ and set it as your terminal font.
 
+
+# Test Mod
+
+This is just a almost hello world mod to test if everything runs well
+
+```
+print(string.format("Hello world from Lua Mod!!!"))
+
+local palUtility
+
+local function PalUtility()
+    if not palUtility or not palUtility:IsValid() then
+        palUtility = StaticFindObject("/Script/Pal.Default__PalUtility")
+    end
+    return palUtility
+end
+
+function SendMessage(msg)
+    local Player = FindFirstOf("PalPlayerCharacter")
+    PalUtility():SendSystemAnnounce(Player, msg)
+end
+
+RegisterHook("/Script/Pal.PalNetworkItemComponent:RequestDrop_ToServer", function (self) 
+    SendMessage("Player has dropped item")
+    print("Player has dropped item\n")
+end)
+
+RegisterHook("/Script/Engine.PlayerController:ServerAcknowledgePossession", function (self) 
+    SendMessage("Player has possessed")
+    print("Player has possessed\n")
+end)
+
+RegisterHook("/Script/Pal.PalPlayerState:EnterChat_Receive", function (self, msg) 
+    local message = msg:get()
+    local my = self:get()
+    local msg = message.Message
+    local message_text = msg:ToString()
+    if message_text == "Test" then
+        local player = my:GetPlayerController()
+        local state = self:get()
+        
+        local name = state:GetPlayerName()
+        print(string.format("[Test] PlayerController: %s\n", name:ToString()))
+        print(string.format("[Test] Valid?: %s\n", tostring(player:IsValid())))
+        local character = player:GetDefaultPlayerCharacter()
+        local characterb = player:GetControlPalCharacter()
+        print(string.format("[Test] Character Valid?: %s\n", tostring(character:IsValid())))
+        print(string.format("[Test] Characterb Valid?: %s\n", tostring(characterb:IsValid())))
+    end
+    print(string.format("Chat msg = %s\n", message_text))
+end)
+
+
+RegisterKeyBind(Key.U, {ModifierKey.ALT}, function()
+    print("Alt + U is pressed\n")
+end)
+
+```
+
 # Known Issues
 ## BP Mod
 
