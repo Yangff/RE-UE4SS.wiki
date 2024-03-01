@@ -52,10 +52,12 @@ The default link is to libncurses**w**.so.6, which can cause problems if you're 
 
 ## Icons
 If you want to see the icon in the TUI interface, you can modify the configuration file's
-``
+
+```
 [TUI]
 TUINerdFont=0
 ```
+
 to 1, provided you properly install a nerd font (preferably equal-width) https://www.nerdfonts.com/ and set it as your terminal font.
 
 # Known Issues
