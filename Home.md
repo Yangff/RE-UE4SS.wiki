@@ -19,6 +19,11 @@ Finally, run it with `LD_PRELOAD=/<UE4SS Location>/libUE4SS.so /<Game Location>/
 
 Sometimes it crashes at the early load and just like UE4SS on windows that is normal because of some racing between the async load and the hooking. If it still crash when the mods start to load .. something may go wrong..
 
+
+# Update
+
+Case sensitive shouldn't be a problem right now, but if it can't find your mod please check that and let me know it's not working for which file (mods.txt? enabled.txt? etc)
+
 # Known Issues
 ## BP Mod
 
